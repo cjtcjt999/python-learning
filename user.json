@@ -1,0 +1,17 @@
+{
+    "completed_count": 2,
+    "processing_count": 1,
+    "failed_count": 1,
+    "total_price": 8000,
+    "completed_samples": [
+        "NGS001",
+        "NGS003"
+    ],
+    "highest_price_sample": {
+        "sample_id": "NGS001",
+        "name": "张三",
+        "age": 28,
+        "status": "completed",
+        "price": 2500
+    }
+}

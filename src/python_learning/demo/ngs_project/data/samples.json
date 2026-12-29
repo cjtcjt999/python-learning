@@ -1,0 +1,16 @@
+[
+    {
+        "sample_id": "NGS001",
+        "name": "cjt",
+        "age": 27,
+        "status": "good",
+        "price": 30000.0
+    },
+    {
+        "sample_id": "NGS002",
+        "name": "瞿辉",
+        "age": 27,
+        "status": "success",
+        "price": 100.0
+    }
+]
